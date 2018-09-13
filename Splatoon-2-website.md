@@ -1,0 +1,1 @@
+[sploosh webs](https://17albu.ssis.nu/splatoonsida/Stor%20uppgift%20(splatoon%20sida)/bootstrapen/splatoon-hemsida.html)
